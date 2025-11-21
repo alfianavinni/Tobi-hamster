@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Cute Syrian Hamster Animation</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(to bottom, #FFD700, #FF69B4);
+            margin: 0;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+        .hamster {
+            position: relative;
+            width: 200px;
+            height: 150px;
+            animation: bounce 3s infinite ease-in-out;
+        }
+        .body {
+            position: absolute;
+            width: 120px;
+            height: 80px;
+            background: #F5DEB3;
+            border-radius: 50% 50% 40% 40%;
+            top: 50px;
+            left: 40px;
+            box-shadow: inset -10px -10px 0 #D2691E;
+        }
+        .head {
+            position: absolute;
+            width: 80px;
+            height: 70px;
+            background: #F5DEB3;
+            border-radius: 50%;
+            top: 20px;
+            left: 60px;
+            box-shadow: inset -5px -5px 0 #D2691E;
+            animation: wiggle-head 1s infinite alternate;
+        }
+        .ear {
+            position: absolute;
+            width: 20px;
+            height: 30px;
+            background: #F5DEB3;
+            border-radius: 50%;
+            top: 10px;
+            box-shadow: inset -3px -3px 0 #D2691E;
+        }
+        .ear.left {
+            left: 70px;
+        }
+        .ear.right {
+            left: 110px;
+        }
+        .eye {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: #000;
+            border-radius: 50%;
+            top: 35px;
+            animation: blink 2s infinite;
+        }
+        .eye.left {
+            left: 80px;
+        }
+        .eye.right {
+            left: 112px;
+        }
+        .nose {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #FF0000;
+            border-radius: 50%;
+            top: 50px;
+            left: 98px;
+        }
+        .cheek {
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            background: #FFB6C1;
+            border-radius: 50%;
+            top: 45px;
+            animation: blush 1.5s infinite alternate;
+        }
+        .cheek.left {
+            left: 75px;
+        }
+        .cheek.right {
+            left: 110px;
+        }
+        .mouth {
+            position: absolute;
+            width: 10px;
+            height: 5px;
+            background: #000;
+            border-radius: 0 0 50% 50%;
+            top: 55px;
+            left: 95px;
+        }
+        .tail {
+            position: absolute;
+            width: 30px;
+            height: 10px;
+            background: #F5DEB3;
+            border-radius: 50%;
+            top: 70px;
+            left: 10px;
+            transform: rotate(45deg);
+            animation: wag 0.5s infinite alternate;
+        }
+        .leg {
+            position: absolute;
+            width: 15px;
+            height: 20px;
+            background: #F5DEB3;
+            border-radius: 50%;
+            top: 110px;
+            animation: wiggle 0.5s infinite alternate;
+        }
+        .leg.front-left {
+            left: 60px;
+        }
+        .leg.front-right {
+            left: 100px;
+        }
+        .leg.back-left {
+            left: 40px;
+        }
+        .leg.back-right {
+            left: 120px;
+        }
+        .sparkle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #FFD700;
+            border-radius: 50%;
+            animation: sparkle 1s infinite alternate;
+        }
+        .sparkle1 { top: 10px; left: 50px; }
+        .sparkle2 { top: 30px; left: 140px; }
+        .sparkle3 { top: 80px; left: 20px; }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        @keyframes wiggle-head {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(2deg); }
+        }
+        @keyframes blink {
+            0%, 90%, 100% { opacity: 1; }
+            95% { opacity: 0; }
+        }
+        @keyframes blush {
+            0% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        @keyframes wag {
+            0% { transform: rotate(45deg); }
+            100% { transform: rotate(60deg); }
+        }
+        @keyframes wiggle {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(10deg); }
+        }
+        @keyframes sparkle {
+            0% { opacity: 0; transform: scale(0); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="hamster">
+        <div class="body"></div>
+        <div class="head">
+            <div class="ear left"></div>
+            <div class="ear right"></div>
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+            <div class="nose"></div>
+            <div class="cheek left"></div>
+            <div class="cheek right"></div>
+            <div class="mouth"></div>
+        </div>
+        <div class="tail"></div>
+        <div class="leg front-left"></div>
+        <div class="leg front-right"></div>
+        <div class="leg back-left"></div>
+        <div class="leg back-right"></div>
+        <div class="sparkle sparkle1"></div>
+        <div class="sparkle sparkle2"></div>
+        <div class="sparkle sparkle3"></div>
+    </div>
+</body>
+</html>
